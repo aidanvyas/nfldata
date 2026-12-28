@@ -491,6 +491,7 @@ game_id,column,current,corrected
 2022_09_LV_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
 2022_10_ATL_CAR,surface,grass,fieldturf
 2022_10_MIN_BUF,stadium,New Era Field,Highmark Stadium
+2022_10_SEA_TB,stadium_id,GER00,MUN01
 2022_10_SEA_TB,surface,,grass
 2022_11_CAR_BAL,away_qb_id,00-0033275,00-0034855
 2022_11_CAR_BAL,away_qb_name,Phillip Walker,Baker Mayfield
@@ -954,6 +955,7 @@ game_id,column,current,corrected
 2024_10_MIN_JAX,stadium,TIAA Bank Stadium,EverBank Stadium
 2024_10_NYG_CAR,home_qb_id,00-0027973,00-0039150
 2024_10_NYG_CAR,home_qb_name,Andy Dalton,Bryce Young
+2024_10_NYG_CAR,stadium_id,GER00,MUN01
 2024_10_NYG_CAR,surface,,grass
 2024_10_NYJ_ARI,roof,closed,open
 2024_10_PIT_WAS,home_qb_id,00-0032268,00-0039910
@@ -1274,7 +1276,6 @@ game_id,column,current,corrected
 2026_10_MIN_GB,referee,,Clete Blakeman
 2026_10_NE_DET,referee,,Clay Martin
 2026_10_NE_DET,roof,dome,outdoors
-2026_10_NE_DET,stadium_id,MUN01,GER00
 2026_10_NE_DET,surface,,grass
 2026_10_PIT_CIN,referee,,Don Willard
 2026_10_SEA_LV,away_qb_id,00-0034869,00-0035704
@@ -1387,3 +1388,5 @@ game_id,column,current,corrected
 2026_16_TB_ATL,referee,,Alex Moore
 2026_16_TEN_LV,referee,,John Hussey
 2026_16_WAS_MIN,referee,,Clete Blakeman
+2026_18_NYJ_BUF,stadium_id,BUF00,BUF02
+2026_18_NYJ_BUF,surface,a_turf,grass
