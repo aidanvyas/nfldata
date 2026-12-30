@@ -322,205 +322,891 @@ game_id,column,current,corrected
 2020_18_IND_BUF,stadium,New Era Field,Bills Stadium
 2020_19_BAL_BUF,stadium,New Era Field,Bills Stadium
 2021_01_ARI_TEN,surface,grass ,grass
+2021_01_ARI_TEN,temp,82,78
+2021_01_ARI_TEN,wind,8,6
 2021_01_CLE_KC,surface,grass ,grass
+2021_01_CLE_KC,wind,8,12
 2021_01_DAL_TB,surface,grass ,grass
+2021_01_DAL_TB,temp,82,81
+2021_01_DAL_TB,wind,9,5
+2021_01_DEN_NYG,wind,19,18
 2021_01_GB_NO,stadium,TIAA Bank Stadium,TIAA Bank Field
 2021_01_GB_NO,surface,grass ,grass
+2021_01_GB_NO,temp,86,83
+2021_01_GB_NO,wind,9,8
 2021_01_LAC_WAS,surface,grass ,grass
+2021_01_LAC_WAS,wind,4,8
+2021_01_MIA_NE,temp,81,82
+2021_01_MIA_NE,wind,15,13
+2021_01_MIN_CIN,temp,81,84
+2021_01_MIN_CIN,wind,15,10
 2021_01_NYJ_CAR,surface,grass ,fieldturf
+2021_01_NYJ_CAR,temp,81,84
+2021_01_NYJ_CAR,wind,0,5
+2021_01_PHI_ATL,temp,,81
+2021_01_PHI_ATL,wind,,3
 2021_01_PIT_BUF,stadium,New Era Field,Highmark Stadium
+2021_01_PIT_BUF,wind,17,16
 2021_02_ATL_TB,surface,grass ,grass
+2021_02_ATL_TB,temp,85,83
+2021_02_ATL_TB,wind,0,5
 2021_02_BUF_MIA,surface,grass ,grass
+2021_02_BUF_MIA,temp,89,88
+2021_02_BUF_MIA,wind,7,6
 2021_02_CIN_CHI,surface,grass ,grass
+2021_02_CIN_CHI,temp,80,81
+2021_02_CIN_CHI,wind,0,4
 2021_02_DEN_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
 2021_02_DEN_JAX,surface,grass ,grass
+2021_02_DEN_JAX,temp,80,78
+2021_02_DEN_JAX,wind,7,6
 2021_02_DET_GB,surface,grass ,grass
 2021_02_HOU_CLE,surface,grass ,grass
+2021_02_HOU_CLE,wind,12,7
+2021_02_KC_BAL,temp,82,73
+2021_02_KC_BAL,wind,8,2
 2021_02_LV_PIT,surface,grass ,grass
+2021_02_LV_PIT,temp,77,79
+2021_02_LV_PIT,wind,4,2
 2021_02_MIN_ARI,surface,grass ,grass
+2021_02_NE_NYJ,temp,72,73
+2021_02_NE_NYJ,wind,13,10
 2021_02_NO_CAR,surface,grass ,fieldturf
+2021_02_NO_CAR,temp,83,82
+2021_02_NO_CAR,wind,4,6
 2021_02_NYG_WAS,surface,grass ,grass
+2021_02_NYG_WAS,temp,71,72
+2021_02_NYG_WAS,wind,0,5
 2021_02_SF_PHI,surface,grass ,grass
+2021_02_SF_PHI,temp,76,75
+2021_02_SF_PHI,wind,13,8
+2021_02_TEN_SEA,temp,62,61
+2021_02_TEN_SEA,wind,14,12
 2021_03_ARI_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
 2021_03_ARI_JAX,surface,grass ,grass
+2021_03_ARI_JAX,temp,81,80
+2021_03_ARI_JAX,wind,4,7
+2021_03_ATL_NYG,temp,69,70
 2021_03_CHI_CLE,surface,grass ,grass
+2021_03_CHI_CLE,temp,70,68
+2021_03_CHI_CLE,wind,22,14
 2021_03_CIN_PIT,surface,grass ,grass
+2021_03_CIN_PIT,temp,67,70
+2021_03_CIN_PIT,wind,9,11
 2021_03_IND_TEN,surface,grass ,grass
+2021_03_IND_TEN,wind,4,2
 2021_03_LAC_KC,surface,grass ,grass
+2021_03_LAC_KC,wind,19,20
+2021_03_NO_NE,temp,73,70
+2021_03_NO_NE,wind,11,10
 2021_03_NYJ_DEN,surface,grass ,grass
+2021_03_NYJ_DEN,temp,82,85
+2021_03_NYJ_DEN,wind,6,7
+2021_03_PHI_DAL,temp,,84
+2021_03_PHI_DAL,wind,,7
 2021_03_WAS_BUF,stadium,New Era Field,Highmark Stadium
+2021_03_WAS_BUF,temp,67,66
+2021_03_WAS_BUF,wind,21,20
 2021_04_BAL_DEN,surface,grass ,grass
+2021_04_BAL_DEN,temp,77,76
+2021_04_BAL_DEN,wind,11,9
 2021_04_DET_CHI,surface,grass ,grass
+2021_04_DET_CHI,wind,4,3
 2021_04_HOU_BUF,stadium,New Era Field,Highmark Stadium
 2021_04_IND_MIA,surface,grass ,grass
+2021_04_IND_MIA,wind,16,10
+2021_04_JAX_CIN,temp,65,70
+2021_04_JAX_CIN,wind,0,5
 2021_04_KC_PHI,surface,grass ,grass
+2021_04_KC_PHI,wind,8,4
 2021_04_NYG_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
 2021_04_PIT_GB,surface,grass ,grass
+2021_04_PIT_GB,wind,4,5
+2021_04_SEA_SF,temp,80,88
+2021_04_SEA_SF,wind,0,10
+2021_04_TB_NE,temp,62,61
+2021_04_TB_NE,wind,4,5
+2021_04_TEN_NYJ,wind,9,10
+2021_04_WAS_ATL,temp,,76
+2021_04_WAS_ATL,wind,,6
 2021_05_BUF_KC,surface,grass ,grass
+2021_05_BUF_KC,temp,76,71
+2021_05_BUF_KC,wind,0,10
 2021_05_DEN_PIT,surface,grass ,grass
+2021_05_DEN_PIT,temp,71,73
+2021_05_DEN_PIT,wind,9,8
+2021_05_GB_CIN,temp,76,80
+2021_05_GB_CIN,wind,12,8
+2021_05_IND_BAL,wind,6,4
+2021_05_LA_SEA,temp,56,61
+2021_05_LA_SEA,wind,8,7
 2021_05_MIA_TB,surface,grass ,grass
+2021_05_MIA_TB,wind,7,6
 2021_05_NO_WAS,surface,grass ,grass
+2021_05_NO_WAS,temp,70,68
+2021_05_NO_WAS,wind,12,9
+2021_05_NYJ_ATL,wind,8,7
 2021_05_PHI_CAR,surface,grass ,fieldturf
+2021_05_PHI_CAR,temp,76,77
+2021_05_PHI_CAR,wind,13,11
 2021_05_SF_ARI,surface,grass ,grass
 2021_05_TEN_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
 2021_05_TEN_JAX,surface,grass ,grass
+2021_05_TEN_JAX,wind,11,13
 2021_06_ARI_CLE,surface,grass ,grass
 2021_06_BUF_TEN,surface,grass ,grass
+2021_06_BUF_TEN,temp,66,65
+2021_06_BUF_TEN,wind,6,0
+2021_06_DAL_NE,temp,62,61
+2021_06_DAL_NE,wind,11,10
 2021_06_GB_CHI,surface,grass ,grass
+2021_06_GB_CHI,temp,59,62
+2021_06_GB_CHI,wind,6,5
+2021_06_HOU_IND,temp,,58
+2021_06_HOU_IND,wind,,10
 2021_06_KC_WAS,surface,grass ,grass
+2021_06_KC_WAS,wind,13,15
+2021_06_LAC_BAL,wind,15,16
 2021_06_LV_DEN,surface,grass ,grass
+2021_06_LV_DEN,temp,76,69
+2021_06_LV_DEN,wind,8,7
+2021_06_MIA_JAX,temp,63,61
+2021_06_MIA_JAX,wind,11,7
 2021_06_MIN_CAR,surface,grass ,fieldturf
+2021_06_MIN_CAR,temp,62,63
+2021_06_MIN_CAR,wind,7,8
 2021_06_SEA_PIT,surface,grass ,grass
+2021_06_SEA_PIT,temp,49,54
+2021_06_SEA_PIT,wind,6,7
 2021_06_TB_PHI,surface,grass ,grass
+2021_06_TB_PHI,temp,74,70
+2021_06_TB_PHI,wind,8,5
 2021_07_ATL_MIA,surface,grass ,grass
+2021_07_ATL_MIA,temp,85,86
+2021_07_ATL_MIA,wind,9,10
 2021_07_CHI_TB,surface,grass ,grass
+2021_07_CHI_TB,temp,83,76
+2021_07_CIN_BAL,wind,6,7
 2021_07_DEN_CLE,surface,grass ,grass
+2021_07_DEN_CLE,temp,59,61
+2021_07_DEN_CLE,wind,27,25
 2021_07_HOU_ARI,surface,grass ,grass
+2021_07_IND_SF,wind,16,21
 2021_07_KC_TEN,surface,grass ,grass
+2021_07_KC_TEN,temp,74,70
+2021_07_KC_TEN,wind,14,12
+2021_07_NO_SEA,temp,54,55
+2021_07_NO_SEA,wind,16,17
+2021_07_NYJ_NE,temp,52,54
+2021_07_NYJ_NE,wind,0,6
 2021_07_WAS_GB,surface,grass ,grass
+2021_07_WAS_GB,temp,49,50
+2021_07_WAS_GB,wind,11,8
+2021_08_CAR_ATL,temp,,58
+2021_08_CAR_ATL,wind,,12
+2021_08_CIN_NYJ,temp,63,64
 2021_08_GB_ARI,surface,grass ,grass
+2021_08_GB_ARI,temp,,86
+2021_08_GB_ARI,wind,,7
+2021_08_JAX_SEA,wind,8,3
 2021_08_MIA_BUF,stadium,New Era Field,Highmark Stadium
+2021_08_MIA_BUF,temp,54,51
 2021_08_NYG_KC,surface,grass ,grass
+2021_08_NYG_KC,wind,4,3
 2021_08_PIT_CLE,surface,grass ,grass
+2021_08_PIT_CLE,temp,57,56
+2021_08_PIT_CLE,wind,13,19
 2021_08_SF_CHI,surface,grass ,grass
+2021_08_SF_CHI,temp,53,52
+2021_08_SF_CHI,wind,12,13
 2021_08_TB_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
+2021_08_TEN_IND,temp,,56
+2021_08_TEN_IND,wind,,5
 2021_08_WAS_DEN,surface,grass ,grass
+2021_08_WAS_DEN,temp,41,40
+2021_08_WAS_DEN,wind,4,6
+2021_09_ARI_SF,temp,57,62
+2021_09_ARI_SF,wind,8,11
 2021_09_ATL_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
 2021_09_BUF_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
 2021_09_BUF_JAX,surface,grass ,grass
+2021_09_BUF_JAX,temp,59,58
+2021_09_BUF_JAX,wind,16,14
 2021_09_CHI_PIT,surface,grass ,grass
+2021_09_CHI_PIT,wind,7,6
+2021_09_CLE_CIN,temp,56,60
+2021_09_CLE_CIN,wind,0,4
 2021_09_GB_KC,surface,grass ,grass
+2021_09_GB_KC,temp,51,72
+2021_09_GB_KC,wind,12,14
 2021_09_HOU_MIA,surface,grass ,grass
+2021_09_HOU_MIA,wind,19,15
 2021_09_LAC_PHI,surface,grass ,grass
+2021_09_LAC_PHI,temp,54,52
+2021_09_LAC_PHI,wind,11,4
+2021_09_LV_NYG,wind,4,5
+2021_09_MIN_BAL,temp,56,58
 2021_09_NE_CAR,surface,grass ,fieldturf
+2021_09_NE_CAR,wind,16,15
 2021_10_BAL_MIA,surface,grass ,grass
+2021_10_BAL_MIA,wind,4,7
+2021_10_BUF_NYJ,temp,47,48
+2021_10_BUF_NYJ,wind,4,6
 2021_10_CAR_ARI,surface,grass ,grass
+2021_10_CLE_NE,wind,6,7
 2021_10_DET_PIT,surface,grass ,grass
+2021_10_DET_PIT,temp,37,39
+2021_10_LA_SF,temp,59,62
+2021_10_LA_SF,wind,0,3
 2021_10_NO_TEN,surface,grass ,grass
+2021_10_NO_TEN,temp,53,55
 2021_10_PHI_DEN,surface,grass ,grass
+2021_10_PHI_DEN,temp,57,65
+2021_10_PHI_DEN,wind,19,5
 2021_10_SEA_GB,surface,grass ,grass
+2021_10_SEA_GB,wind,11,12
 2021_10_TB_WAS,surface,grass ,grass
+2021_10_TB_WAS,wind,8,9
+2021_11_ARI_SEA,temp,46,45
+2021_11_ARI_SEA,wind,0,2
 2021_11_BAL_CHI,surface,grass ,grass
+2021_11_BAL_CHI,temp,46,43
+2021_11_BAL_CHI,wind,9,13
 2021_11_DAL_KC,surface,grass ,grass
+2021_11_DAL_KC,temp,57,58
+2021_11_DAL_KC,wind,17,14
 2021_11_DET_CLE,surface,grass ,grass
+2021_11_DET_CLE,temp,42,44
+2021_11_DET_CLE,wind,7,12
 2021_11_HOU_TEN,surface,grass ,grass
+2021_11_HOU_TEN,temp,59,56
+2021_11_HOU_TEN,wind,8,10
 2021_11_IND_BUF,stadium,New Era Field,Highmark Stadium
+2021_11_IND_BUF,wind,12,15
+2021_11_MIA_NYJ,temp,52,54
+2021_11_MIA_NYJ,wind,4,8
 2021_11_NO_PHI,surface,grass ,grass
+2021_11_NO_PHI,temp,51,52
+2021_11_NO_PHI,wind,4,7
 2021_11_NYG_TB,surface,grass ,grass
+2021_11_NYG_TB,temp,68,69
 2021_11_SF_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
 2021_11_SF_JAX,surface,grass ,grass
+2021_11_SF_JAX,temp,68,67
+2021_11_SF_JAX,wind,17,12
 2021_11_WAS_CAR,surface,grass ,fieldturf
+2021_11_WAS_CAR,temp,54,58
+2021_11_WAS_CAR,wind,0,1
 2021_12_ATL_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
 2021_12_ATL_JAX,surface,grass ,grass
+2021_12_ATL_JAX,temp,61,62
+2021_12_ATL_JAX,wind,4,11
 2021_12_BUF_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
 2021_12_CAR_MIA,surface,grass ,grass
+2021_12_CAR_MIA,temp,74,77
+2021_12_CAR_MIA,wind,4,5
+2021_12_CLE_BAL,temp,43,45
+2021_12_CLE_BAL,wind,0,3
 2021_12_LAC_DEN,surface,grass ,grass
+2021_12_LAC_DEN,temp,62,66
+2021_12_LAC_DEN,wind,0,5
 2021_12_LA_GB,surface,grass ,grass
 2021_12_LV_DAL,overtime,0,1
+2021_12_MIN_SF,temp,68,67
+2021_12_MIN_SF,wind,7,3
+2021_12_PHI_NYG,temp,39,36
+2021_12_PHI_NYG,wind,4,6
+2021_12_PIT_CIN,temp,43,44
+2021_12_PIT_CIN,wind,12,10
 2021_12_SEA_WAS,surface,grass ,grass
+2021_12_SEA_WAS,temp,41,38
+2021_12_SEA_WAS,wind,9,3
+2021_12_TEN_NE,temp,33,37
+2021_12_TEN_NE,wind,6,7
 2021_13_ARI_CHI,surface,grass ,grass
+2021_13_ARI_CHI,temp,34,35
+2021_13_ARI_CHI,wind,8,10
 2021_13_BAL_PIT,surface,grass ,grass
+2021_13_BAL_PIT,wind,7,9
 2021_13_DAL_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
 2021_13_DEN_KC,surface,grass ,grass
+2021_13_DEN_KC,temp,58,55
+2021_13_DEN_KC,wind,22,15
+2021_13_LAC_CIN,temp,48,51
+2021_13_LAC_CIN,wind,11,7
 2021_13_NE_BUF,stadium,New Era Field,Highmark Stadium
 2021_13_NYG_MIA,surface,grass ,grass
+2021_13_NYG_MIA,temp,80,82
+2021_13_NYG_MIA,wind,11,9
+2021_13_PHI_NYJ,temp,45,47
+2021_13_SF_SEA,wind,4,1
 2021_14_ATL_CAR,surface,grass ,fieldturf
+2021_14_ATL_CAR,temp,48,51
 2021_14_BAL_CLE,surface,grass ,grass
+2021_14_BAL_CLE,temp,46,47
+2021_14_BAL_CLE,wind,14,16
 2021_14_BUF_TB,surface,grass ,grass
+2021_14_BUF_TB,temp,82,81
+2021_14_BUF_TB,wind,4,6
 2021_14_CHI_GB,surface,grass ,grass
+2021_14_CHI_GB,temp,36,37
+2021_14_CHI_GB,wind,8,10
 2021_14_DAL_WAS,surface,grass ,grass
+2021_14_DAL_WAS,wind,17,11
 2021_14_DET_DEN,surface,grass ,grass
+2021_14_DET_DEN,temp,63,61
+2021_14_DET_DEN,wind,8,7
 2021_14_JAX_TEN,surface,grass ,grass
+2021_14_JAX_TEN,temp,45,44
+2021_14_JAX_TEN,wind,0,4
 2021_14_LA_ARI,surface,grass ,grass
+2021_14_LA_ARI,temp,,65
+2021_14_LA_ARI,wind,,3
 2021_14_LV_KC,surface,grass ,grass
+2021_14_LV_KC,temp,47,50
+2021_14_LV_KC,wind,19,20
+2021_14_NO_NYJ,temp,46,48
+2021_14_NO_NYJ,wind,13,14
+2021_14_SEA_HOU,temp,,55
+2021_14_SEA_HOU,wind,,4
+2021_14_SF_CIN,temp,48,45
+2021_14_SF_CIN,wind,9,7
+2021_15_ATL_SF,temp,46,52
+2021_15_ATL_SF,wind,0,5
 2021_15_CAR_BUF,stadium,New Era Field,Highmark Stadium
+2021_15_CAR_BUF,temp,30,29
+2021_15_CIN_DEN,wind,19,8
+2021_15_DAL_NYG,temp,37,40
+2021_15_DAL_NYG,wind,8,17
+2021_15_GB_BAL,wind,11,12
 2021_15_HOU_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
+2021_15_HOU_JAX,temp,80,76
+2021_15_HOU_JAX,wind,12,9
 2021_15_LV_CLE,away_rest,7,8
 2021_15_LV_CLE,home_rest,7,8
+2021_15_LV_CLE,temp,40,43
+2021_15_LV_CLE,wind,8,12
+2021_15_MIN_CHI,temp,37,38
+2021_15_MIN_CHI,wind,8,7
 2021_15_NE_IND,away_rest,13,12
 2021_15_NE_IND,home_rest,14,13
 2021_15_NE_IND,referee,,Carl Cheffers
+2021_15_NO_TB,wind,0,2
+2021_15_NYJ_MIA,temp,82,79
 2021_15_SEA_LA,away_rest,7,9
 2021_15_SEA_LA,home_rest,6,8
+2021_15_TEN_PIT,temp,32,34
+2021_15_TEN_PIT,wind,11,10
 2021_15_WAS_PHI,away_rest,7,9
 2021_15_WAS_PHI,home_rest,14,16
+2021_15_WAS_PHI,temp,42,38
+2021_15_WAS_PHI,wind,7,4
+2021_16_BAL_CIN,temp,52,53
+2021_16_BAL_CIN,wind,0,5
 2021_16_BUF_NE,home_rest,7,8
+2021_16_BUF_NE,temp,38,37
+2021_16_BUF_NE,wind,13,11
 2021_16_CHI_SEA,home_rest,7,5
+2021_16_CHI_SEA,wind,11,14
 2021_16_CLE_GB,away_rest,6,5
+2021_16_CLE_GB,wind,11,10
 2021_16_DEN_LV,home_rest,7,6
+2021_16_DET_ATL,temp,,70
+2021_16_DET_ATL,wind,,4
 2021_16_IND_ARI,away_rest,6,7
+2021_16_JAX_NYJ,temp,47,48
+2021_16_JAX_NYJ,wind,0,12
 2021_16_LA_MIN,away_rest,7,5
 2021_16_MIA_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
 2021_16_NYG_PHI,home_rest,7,5
+2021_16_NYG_PHI,temp,53,50
+2021_16_PIT_KC,temp,60,57
+2021_16_PIT_KC,wind,22,23
+2021_16_SF_TEN,temp,48,54
+2021_16_SF_TEN,wind,7,6
 2021_16_TB_CAR,home_qb_id,00-0034869,00-0027939
 2021_16_TB_CAR,home_qb_name,Sam Darnold,Cam Newton
 2021_16_TB_CAR,surface,grass,fieldturf
+2021_16_TB_CAR,wind,8,5
 2021_16_WAS_DAL,away_rest,7,5
 2021_17_ATL_BUF,stadium,New Era Field,Highmark Stadium
+2021_17_ATL_BUF,temp,26,25
+2021_17_ATL_BUF,wind,11,9
 2021_17_CAR_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
+2021_17_CLE_PIT,temp,25,27
+2021_17_CLE_PIT,wind,12,7
+2021_17_DET_SEA,temp,37,39
+2021_17_DET_SEA,wind,0,10
+2021_17_HOU_SF,temp,50,64
+2021_17_HOU_SF,wind,6,5
+2021_17_JAX_NE,wind,4,5
+2021_17_KC_CIN,wind,13,9
+2021_17_LA_BAL,temp,59,62
+2021_17_LA_BAL,wind,6,7
+2021_17_MIA_TEN,temp,43,36
+2021_17_MIA_TEN,wind,13,11
+2021_17_MIN_GB,wind,9,8
+2021_17_NYG_CHI,temp,25,24
+2021_17_PHI_WAS,temp,62,60
+2021_17_PHI_WAS,wind,4,5
+2021_17_TB_NYJ,wind,9,10
+2021_18_CAR_TB,temp,80,82
+2021_18_CAR_TB,wind,4,6
+2021_18_CIN_CLE,temp,38,37
+2021_18_CIN_CLE,wind,22,23
 2021_18_DAL_PHI,away_rest,7,6
 2021_18_DAL_PHI,home_rest,7,6
+2021_18_DAL_PHI,temp,31,26
+2021_18_DAL_PHI,wind,8,4
 2021_18_IND_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
+2021_18_IND_JAX,temp,76,77
+2021_18_IND_JAX,wind,19,13
 2021_18_KC_DEN,away_rest,7,6
 2021_18_KC_DEN,home_rest,7,6
+2021_18_KC_DEN,temp,41,44
+2021_18_KC_DEN,wind,4,8
+2021_18_NE_MIA,temp,75,76
+2021_18_NE_MIA,wind,8,9
 2021_18_NYJ_BUF,stadium,New Era Field,Highmark Stadium
+2021_18_NYJ_BUF,temp,36,34
+2021_18_NYJ_BUF,wind,19,21
+2021_18_PIT_BAL,temp,36,38
+2021_18_PIT_BAL,wind,0,3
+2021_18_SEA_ARI,temp,,72
+2021_18_SEA_ARI,wind,,1
+2021_18_WAS_NYG,temp,38,36
+2021_18_WAS_NYG,wind,0,14
+2021_19_LV_CIN,temp,31,32
+2021_19_LV_CIN,wind,12,10
 2021_19_NE_BUF,stadium,New Era Field,Highmark Stadium
+2021_19_NE_BUF,wind,8,7
+2021_19_PHI_TB,temp,66,65
+2021_19_PHI_TB,wind,21,18
+2021_20_BUF_KC,temp,35,37
+2021_20_BUF_KC,wind,6,3
+2021_20_CIN_TEN,temp,35,34
+2021_20_LA_TB,temp,50,52
+2021_20_LA_TB,wind,11,10
+2021_20_SF_GB,temp,15,14
+2021_20_SF_GB,wind,12,13
+2021_21_CIN_KC,wind,4,5
+2022_01_BAL_NYJ,temp,,73
+2022_01_BAL_NYJ,wind,,3
 2022_01_CLE_CAR,surface,grass,fieldturf
+2022_01_CLE_CAR,temp,,80
+2022_01_CLE_CAR,wind,,8
+2022_01_DEN_SEA,temp,,74
+2022_01_DEN_SEA,wind,,6
+2022_01_JAX_WAS,temp,,74
+2022_01_JAX_WAS,wind,,4
+2022_01_NE_MIA,temp,,92
+2022_01_NE_MIA,wind,,12
+2022_01_NYG_TEN,temp,,75
+2022_01_NYG_TEN,wind,,9
+2022_01_PIT_CIN,temp,,76
+2022_01_PIT_CIN,wind,,5
+2022_01_SF_CHI,temp,,69
+2022_01_SF_CHI,wind,,16
+2022_02_CAR_NYG,temp,,73
+2022_02_CAR_NYG,wind,,12
+2022_02_CHI_GB,temp,,73
+2022_02_CHI_GB,wind,,5
+2022_02_HOU_DEN,temp,,77
+2022_02_HOU_DEN,wind,,11
 2022_02_IND_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
+2022_02_IND_JAX,temp,,78
+2022_02_IND_JAX,wind,,9
+2022_02_LAC_KC,temp,,81
+2022_02_LAC_KC,wind,,13
+2022_02_MIA_BAL,temp,,82
+2022_02_MIA_BAL,wind,,6
+2022_02_MIN_PHI,temp,,76
+2022_02_MIN_PHI,wind,,4
+2022_02_NE_PIT,temp,,81
+2022_02_NE_PIT,wind,,8
+2022_02_NYJ_CLE,temp,,80
+2022_02_NYJ_CLE,wind,,11
+2022_02_SEA_SF,temp,,63
+2022_02_SEA_SF,wind,,10
 2022_02_TB_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
 2022_02_TEN_BUF,stadium,New Era Field,Highmark Stadium
+2022_02_TEN_BUF,temp,,70
+2022_02_TEN_BUF,wind,,11
+2022_03_ATL_SEA,temp,,67
+2022_03_ATL_SEA,wind,,6
+2022_03_BAL_NE,temp,,66
+2022_03_BAL_NE,wind,,10
+2022_03_BUF_MIA,temp,,89
+2022_03_BUF_MIA,wind,,5
+2022_03_CIN_NYJ,temp,,66
+2022_03_CIN_NYJ,wind,,8
+2022_03_DAL_NYG,temp,,66
+2022_03_DAL_NYG,wind,,5
+2022_03_GB_TB,temp,,88
+2022_03_GB_TB,wind,,5
+2022_03_HOU_CHI,temp,,66
+2022_03_HOU_CHI,wind,,13
 2022_03_JAX_LAC,home_qb_name,Justin Herbery,Justin Herbert
+2022_03_KC_IND,temp,,65
+2022_03_KC_IND,wind,,8
+2022_03_LV_TEN,temp,,77
+2022_03_LV_TEN,wind,,5
 2022_03_NO_CAR,surface,grass,fieldturf
+2022_03_NO_CAR,temp,,68
+2022_03_NO_CAR,wind,,7
+2022_03_PHI_WAS,temp,,72
+2022_03_PHI_WAS,wind,,9
+2022_03_PIT_CLE,temp,,60
+2022_03_PIT_CLE,wind,,21
+2022_03_SF_DEN,temp,,73
+2022_03_SF_DEN,wind,,8
 2022_04_ARI_CAR,surface,grass,fieldturf
+2022_04_ARI_CAR,temp,,65
+2022_04_ARI_CAR,wind,,9
+2022_04_BUF_BAL,temp,,52
+2022_04_BUF_BAL,wind,,10
+2022_04_CHI_NYG,temp,,58
+2022_04_CHI_NYG,wind,,10
+2022_04_CLE_ATL,temp,,72
+2022_04_CLE_ATL,wind,,10
+2022_04_JAX_PHI,temp,,59
+2022_04_JAX_PHI,wind,,15
+2022_04_KC_TB,temp,,75
+2022_04_KC_TB,wind,,7
+2022_04_LA_SF,temp,,73
+2022_04_LA_SF,wind,,13
+2022_04_MIA_CIN,temp,,61
+2022_04_MIA_CIN,wind,,7
+2022_04_MIN_NO,temp,,64
+2022_04_MIN_NO,wind,,6
+2022_04_NE_GB,temp,,66
+2022_04_NE_GB,wind,,10
+2022_04_NYJ_PIT,temp,,58
+2022_04_NYJ_PIT,wind,,8
+2022_04_TEN_IND,temp,,63
+2022_04_TEN_IND,wind,,7
+2022_05_ATL_TB,temp,,83
+2022_05_ATL_TB,wind,,8
+2022_05_CIN_BAL,temp,,60
+2022_05_CIN_BAL,wind,,3
+2022_05_DET_NE,temp,,58
+2022_05_DET_NE,wind,,12
 2022_05_HOU_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
+2022_05_HOU_JAX,temp,,80
+2022_05_HOU_JAX,wind,,8
+2022_05_IND_DEN,temp,,69
+2022_05_IND_DEN,wind,,6
+2022_05_LAC_CLE,temp,,59
+2022_05_LAC_CLE,wind,,15
+2022_05_LV_KC,temp,,77
+2022_05_LV_KC,wind,,5
+2022_05_MIA_NYJ,temp,,63
+2022_05_MIA_NYJ,wind,,12
+2022_05_NYG_GB,temp,,64
+2022_05_NYG_GB,wind,,10
 2022_05_PIT_BUF,stadium,New Era Field,Highmark Stadium
+2022_05_PIT_BUF,temp,,55
+2022_05_PIT_BUF,wind,,16
 2022_05_SEA_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
 2022_05_SF_CAR,surface,grass,fieldturf
+2022_05_SF_CAR,temp,,68
+2022_05_SF_CAR,wind,,3
+2022_05_TEN_WAS,temp,,61
+2022_05_TEN_WAS,wind,,9
+2022_06_ARI_SEA,temp,,72
+2022_06_ARI_SEA,wind,,5
+2022_06_BAL_NYG,temp,,60
+2022_06_BAL_NYG,wind,,3
+2022_06_BUF_KC,temp,,62
+2022_06_BUF_KC,wind,,15
 2022_06_CIN_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
+2022_06_DAL_PHI,temp,,63
+2022_06_DAL_PHI,wind,,3
+2022_06_JAX_IND,temp,,62
+2022_06_JAX_IND,wind,,5
 2022_06_MIN_MIA,home_qb_id,00-0031237,00-0037327
 2022_06_MIN_MIA,home_qb_name,Teddy Bridgewater,Skylar Thompson
+2022_06_MIN_MIA,temp,,86
+2022_06_MIN_MIA,wind,,14
+2022_06_NE_CLE,temp,,62
+2022_06_NE_CLE,wind,,11
+2022_06_NYJ_GB,temp,,49
+2022_06_NYJ_GB,wind,,12
+2022_06_SF_ATL,temp,,77
+2022_06_SF_ATL,wind,,4
+2022_06_TB_PIT,temp,,62
+2022_06_TB_PIT,wind,,7
+2022_06_WAS_CHI,temp,,46
+2022_06_WAS_CHI,wind,,14
+2022_07_ATL_CIN,temp,,73
+2022_07_ATL_CIN,wind,,7
+2022_07_CHI_NE,temp,,56
+2022_07_CHI_NE,wind,,4
+2022_07_CLE_BAL,temp,,64
+2022_07_CLE_BAL,wind,,6
+2022_07_GB_WAS,temp,,62
+2022_07_GB_WAS,wind,,7
+2022_07_IND_TEN,temp,,74
+2022_07_IND_TEN,wind,,12
 2022_07_KC_SF,surface,,grass
+2022_07_KC_SF,temp,,64
+2022_07_KC_SF,wind,,10
+2022_07_NO_ARI,temp,,89
+2022_07_NO_ARI,wind,,3
 2022_07_NYG_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
+2022_07_NYG_JAX,temp,,71
+2022_07_NYG_JAX,wind,,6
+2022_07_NYJ_DEN,temp,,64
+2022_07_NYJ_DEN,wind,,15
+2022_07_PIT_MIA,temp,,78
+2022_07_PIT_MIA,wind,,10
 2022_07_TB_CAR,surface,grass,fieldturf
+2022_07_TB_CAR,temp,,67
+2022_07_TB_CAR,wind,,5
+2022_08_BAL_TB,temp,,79
+2022_08_BAL_TB,wind,,4
+2022_08_CHI_DAL,temp,,66
+2022_08_CHI_DAL,wind,,7
 2022_08_DEN_JAX,surface,,grass
+2022_08_DEN_JAX,temp,,61
+2022_08_DEN_JAX,wind,,11
 2022_08_GB_BUF,stadium,New Era Field,Highmark Stadium
+2022_08_GB_BUF,temp,,50
+2022_08_GB_BUF,wind,,4
 2022_08_LV_NO,home_qb_id,00-0031503,00-0027973
 2022_08_LV_NO,home_qb_name,Jameis Winston,Andy Dalton
 2022_08_LV_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
+2022_08_NE_NYJ,temp,,59
+2022_08_NE_NYJ,wind,,1
+2022_08_NYG_SEA,temp,,54
+2022_08_NYG_SEA,wind,,12
+2022_08_PIT_PHI,temp,,61
+2022_08_PIT_PHI,wind,,2
 2022_09_BAL_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
+2022_09_BUF_NYJ,temp,69,76
+2022_09_BUF_NYJ,wind,17,11
+2022_09_CAR_CIN,temp,68,70
+2022_09_CAR_CIN,wind,11,9
+2022_09_IND_NE,temp,78,75
+2022_09_IND_NE,wind,13,15
+2022_09_LAC_ATL,temp,,80
+2022_09_LAC_ATL,wind,,5
+2022_09_LA_TB,wind,2,7
 2022_09_LV_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
+2022_09_LV_JAX,wind,14,12
+2022_09_MIA_CHI,temp,58,62
+2022_09_MIA_CHI,wind,17,15
+2022_09_MIN_WAS,temp,71,76
+2022_09_MIN_WAS,wind,11,9
+2022_09_SEA_ARI,temp,,76
+2022_09_SEA_ARI,wind,,4
+2022_09_TEN_KC,temp,54,58
+2022_09_TEN_KC,wind,7,14
 2022_10_ATL_CAR,surface,grass,fieldturf
+2022_10_ATL_CAR,temp,61,60
+2022_10_ATL_CAR,wind,12,11
+2022_10_CLE_MIA,wind,7,6
+2022_10_DEN_TEN,temp,36,35
+2022_10_DEN_TEN,wind,9,7
+2022_10_DET_CHI,wind,13,11
+2022_10_JAX_KC,wind,7,9
+2022_10_LAC_SF,temp,57,58
+2022_10_LAC_SF,wind,6,7
 2022_10_MIN_BUF,stadium,New Era Field,Highmark Stadium
+2022_10_MIN_BUF,wind,11,8
+2022_10_NO_PIT,temp,37,41
+2022_10_NO_PIT,wind,15,14
 2022_10_SEA_TB,stadium_id,GER00,MUN01
 2022_10_SEA_TB,surface,,grass
+2022_10_SEA_TB,temp,,48
+2022_10_SEA_TB,wind,,5
+2022_10_WAS_PHI,temp,43,40
+2022_10_WAS_PHI,wind,6,3
 2022_11_CAR_BAL,away_qb_id,00-0033275,00-0034855
 2022_11_CAR_BAL,away_qb_name,Phillip Walker,Baker Mayfield
+2022_11_CAR_BAL,wind,2,18
+2022_11_CIN_PIT,temp,27,32
+2022_11_CIN_PIT,wind,12,14
 2022_11_LA_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
+2022_11_LV_DEN,temp,49,46
+2022_11_LV_DEN,wind,11,8
+2022_11_NYJ_NE,temp,42,37
+2022_11_NYJ_NE,wind,2,17
 2022_11_PHI_IND,home_qb_id,00-0036879,00-0026143
 2022_11_PHI_IND,home_qb_name,Sam Ehlinger,Matt Ryan
 2022_11_SF_ARI,surface,,grass
+2022_11_SF_ARI,temp,,60
+2022_11_SF_ARI,wind,,3
+2022_11_TEN_GB,temp,25,26
+2022_11_TEN_GB,wind,11,10
+2022_12_ATL_WAS,temp,46,49
+2022_12_ATL_WAS,wind,9,6
 2022_12_BAL_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
+2022_12_BAL_JAX,temp,77,74
+2022_12_BAL_JAX,wind,19,14
+2022_12_CHI_NYJ,temp,50,52
+2022_12_CHI_NYJ,wind,9,7
+2022_12_CIN_TEN,temp,56,55
+2022_12_CIN_TEN,wind,14,20
 2022_12_DEN_CAR,surface,grass,fieldturf
+2022_12_DEN_CAR,temp,66,65
+2022_12_DEN_CAR,wind,15,11
+2022_12_GB_PHI,temp,62,61
+2022_12_GB_PHI,wind,24,14
+2022_12_HOU_MIA,temp,84,87
+2022_12_HOU_MIA,wind,13,9
 2022_12_LAC_ARI,roof,closed,open
+2022_12_LAC_ARI,temp,,66
+2022_12_LAC_ARI,wind,,1
+2022_12_LA_KC,wind,6,10
+2022_12_LV_SEA,temp,44,45
+2022_12_LV_SEA,wind,8,7
+2022_12_NO_SF,temp,59,67
+2022_12_NO_SF,wind,2,3
+2022_12_TB_CLE,wind,14,17
+2022_13_BUF_NE,wind,2,5
+2022_13_DEN_BAL,temp,63,43
+2022_13_DEN_BAL,wind,8,3
+2022_13_GB_CHI,temp,38,34
+2022_13_GB_CHI,wind,12,14
+2022_13_KC_CIN,temp,57,41
+2022_13_KC_CIN,wind,2,6
+2022_13_MIA_SF,temp,38,58
+2022_13_MIA_SF,wind,6,5
+2022_13_NO_TB,temp,69,72
+2022_13_NO_TB,wind,2,3
+2022_13_TEN_PHI,temp,60,45
+2022_13_WAS_NYG,temp,40,44
+2022_13_WAS_NYG,wind,9,7
+2022_14_BAL_PIT,temp,42,43
+2022_14_BAL_PIT,wind,12,6
+2022_14_CLE_CIN,temp,47,48
+2022_14_CLE_CIN,wind,8,6
+2022_14_JAX_TEN,temp,54,50
+2022_14_JAX_TEN,wind,8,5
+2022_14_KC_DEN,temp,55,62
+2022_14_KC_DEN,wind,4,15
 2022_14_LV_LA,home_qb_id,00-0034855,00-0034899
 2022_14_LV_LA,home_qb_name,Baker Mayfield,John Wolford
 2022_14_NYJ_BUF,stadium,New Era Field,Highmark Stadium
+2022_14_NYJ_BUF,temp,36,37
+2022_14_NYJ_BUF,wind,11,10
+2022_14_TB_SF,wind,8,11
+2022_15_ARI_DEN,temp,37,39
+2022_15_ARI_DEN,wind,4,6
 2022_15_ATL_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
+2022_15_BAL_CLE,temp,34,32
+2022_15_CIN_TB,temp,66,67
+2022_15_CIN_TB,wind,6,9
 2022_15_DAL_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
+2022_15_DAL_JAX,temp,54,51
+2022_15_DAL_JAX,wind,9,4
+2022_15_DET_NYJ,temp,38,39
+2022_15_DET_NYJ,wind,13,10
+2022_15_LA_GB,wind,4,5
 2022_15_MIA_BUF,stadium,New Era Field,Highmark Stadium
+2022_15_MIA_BUF,temp,29,30
+2022_15_MIA_BUF,wind,4,9
+2022_15_NYG_WAS,temp,35,34
+2022_15_NYG_WAS,wind,13,10
+2022_15_PHI_CHI,temp,17,18
+2022_15_PHI_CHI,wind,17,16
 2022_15_PIT_CAR,away_qb_id,00-0038102,00-0033869
 2022_15_PIT_CAR,away_qb_name,Kenny Pickett,Mitch Trubisky
 2022_15_PIT_CAR,surface,grass,fieldturf
+2022_15_PIT_CAR,temp,47,46
+2022_15_PIT_CAR,wind,7,3
+2022_15_SF_SEA,temp,,39
+2022_15_SF_SEA,wind,,6
+2022_16_ATL_BAL,wind,9,16
+2022_16_BUF_CHI,temp,7,9
+2022_16_BUF_CHI,wind,17,26
+2022_16_CIN_NE,temp,21,17
+2022_16_CIN_NE,wind,2,12
 2022_16_DET_CAR,surface,grass,fieldturf
+2022_16_DET_CAR,wind,12,10
+2022_16_GB_MIA,temp,45,46
+2022_16_GB_MIA,wind,14,12
+2022_16_HOU_TEN,temp,22,20
+2022_16_HOU_TEN,wind,14,10
+2022_16_JAX_NYJ,temp,43,45
+2022_16_JAX_NYJ,wind,17,14
+2022_16_LV_PIT,temp,9,8
+2022_16_LV_PIT,wind,21,16
+2022_16_NO_CLE,wind,27,26
+2022_16_SEA_KC,wind,9,15
+2022_16_TB_ARI,temp,,69
+2022_16_TB_ARI,wind,,2
+2022_16_WAS_SF,temp,54,62
+2022_16_WAS_SF,wind,2,1
+2022_17_CAR_TB,temp,75,73
+2022_17_CAR_TB,wind,2,5
+2022_17_CLE_WAS,temp,59,62
+2022_17_CLE_WAS,wind,9,7
+2022_17_DAL_TEN,temp,56,59
+2022_17_DAL_TEN,wind,4,10
+2022_17_DEN_KC,temp,47,53
+2022_17_DEN_KC,wind,2,8
+2022_17_IND_NYG,temp,52,53
+2022_17_IND_NYG,wind,14,12
+2022_17_MIA_NE,temp,53,51
+2022_17_MIA_NE,wind,2,12
+2022_17_MIN_GB,temp,39,40
+2022_17_MIN_GB,wind,7,9
+2022_17_NO_PHI,temp,54,55
+2022_17_NO_PHI,wind,11,10
+2022_17_NYJ_SEA,temp,45,46
+2022_17_PIT_BAL,temp,44,50
+2022_17_PIT_BAL,wind,2,0
+2022_18_ARI_SF,temp,57,60
+2022_18_ARI_SF,wind,2,10
+2022_18_BAL_CIN,temp,38,40
+2022_18_BAL_CIN,wind,7,5
 2022_18_CAR_NO,stadium,Mercedes-Benz Superdome,Caesars Superdome
+2022_18_CLE_PIT,temp,36,39
+2022_18_CLE_PIT,wind,8,4
+2022_18_DAL_WAS,wind,7,6
+2022_18_DET_GB,wind,4,7
+2022_18_LAC_DEN,temp,43,51
+2022_18_LAC_DEN,wind,4,7
+2022_18_LA_SEA,temp,45,47
+2022_18_LA_SEA,wind,4,7
+2022_18_MIN_CHI,temp,32,34
+2022_18_MIN_CHI,wind,2,3
 2022_18_NE_BUF,stadium,New Era Field,Highmark Stadium
+2022_18_NE_BUF,temp,30,31
+2022_18_NE_BUF,wind,6,4
+2022_18_NYG_PHI,temp,43,42
+2022_18_NYG_PHI,wind,12,5
+2022_18_NYJ_MIA,temp,75,78
+2022_18_NYJ_MIA,wind,9,11
 2022_18_TB_ATL,away_qb_id,00-0027948,00-0019596
 2022_18_TB_ATL,away_qb_name,Blaine Gabbert,Tom Brady
 2022_18_TEN_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
+2022_18_TEN_JAX,temp,56,59
+2022_19_BAL_CIN,temp,30,35
+2022_19_BAL_CIN,wind,4,5
+2022_19_DAL_TB,temp,58,56
+2022_19_DAL_TB,wind,2,1
 2022_19_LAC_JAX,stadium,TIAA Bank Stadium,TIAA Bank Field
+2022_19_LAC_JAX,temp,37,45
+2022_19_LAC_JAX,wind,4,6
 2022_19_MIA_BUF,stadium,New Era Field,Highmark Stadium
+2022_19_MIA_BUF,temp,27,28
+2022_19_MIA_BUF,wind,4,2
+2022_19_SEA_SF,wind,11,5
 2022_20_CIN_BUF,stadium,New Era Field,Highmark Stadium
+2022_20_CIN_BUF,temp,32,34
+2022_20_DAL_SF,temp,55,59
+2022_20_DAL_SF,wind,19,15
+2022_20_JAX_KC,temp,36,37
+2022_20_NYG_PHI,temp,40,38
+2022_20_NYG_PHI,wind,6,5
+2022_21_SF_PHI,temp,52,51
+2022_21_SF_PHI,wind,14,13
 2022_22_KC_PHI,roof,closed,open
+2022_22_KC_PHI,temp,,77
+2022_22_KC_PHI,wind,,11
 2023_01_ARI_WAS,ftn,,6172
 2023_01_ARI_WAS,surface,,grass
 2023_01_BUF_NYJ,ftn,,6179
@@ -1163,230 +1849,659 @@ game_id,column,current,corrected
 2025_18_TEN_JAX,stadium,TIAA Bank Stadium,EverBank Stadium
 2025_19_BUF_JAX,stadium,TIAA Bank Stadium,EverBank Stadium
 2025_19_LA_CAR,surface,grass,fieldturf
+2026_01_BAL_IND,surface,fieldturf,matrixturf
+2026_01_BUF_HOU,surface,astroturf,matrixturf
+2026_01_CHI_CAR,surface,grass,fieldturf
+2026_01_NYJ_TEN,surface,grass,matrixturf
 2026_01_SF_LA,roof,dome,outdoors
 2026_02_CAR_ATL,home_qb_id,00-0036212,00-0033662
 2026_02_CAR_ATL,home_qb_name,Tua Tagovailoa,Cooper Rush
+2026_02_CIN_HOU,surface,astroturf,matrixturf
 2026_02_DET_BUF,stadium_id,BUF00,BUF02
+2026_02_NO_BAL,temp,79,77
+2026_02_NO_BAL,wind,10,7
+2026_02_PHI_TEN,surface,grass,matrixturf
 2026_03_BAL_DAL,roof,open,outdoors
+2026_03_HOU_IND,surface,fieldturf,matrixturf
+2026_03_HOU_IND,temp,,67
+2026_03_HOU_IND,wind,,1
 2026_03_LAC_BUF,stadium_id,BUF00,BUF02
 2026_03_SEA_WAS,away_qb_id,00-0035704,00-0034869
 2026_03_SEA_WAS,away_qb_name,Drew Lock,Sam Darnold
 2026_03_SEA_WAS,home_qb_id,00-0039910,00-0032268
 2026_03_SEA_WAS,home_qb_name,Jayden Daniels,Marcus Mariota
+2026_04_DAL_HOU,surface,astroturf,matrixturf
+2026_04_DET_CAR,surface,grass,fieldturf
 2026_04_LAC_SEA,home_qb_id,00-0035704,00-0034869
 2026_04_LAC_SEA,home_qb_name,Drew Lock,Sam Darnold
 2026_04_NE_BUF,stadium_id,BUF00,BUF02
 2026_04_NYJ_CHI,home_qb_id,00-0028986,00-0038416
 2026_04_NYJ_CHI,home_qb_name,Case Keenum,Tyson Bagent
 2026_05_BAL_ATL,referee,,Brad Allen
+2026_05_BAL_ATL,surface,,fieldturf
+2026_05_BAL_ATL,temp,,64
+2026_05_BAL_ATL,wind,,3
 2026_05_BUF_LA,referee,,Scott Novak
+2026_05_BUF_LA,surface,,matrixturf
 2026_05_CHI_GB,referee,,Clay Martin
+2026_05_CHI_GB,surface,,grass
+2026_05_CHI_GB,temp,,73
+2026_05_CHI_GB,wind,,13
 2026_05_CIN_MIA,referee,,Brad Rogers
+2026_05_CIN_MIA,surface,,grass
+2026_05_CIN_MIA,temp,,90
+2026_05_CIN_MIA,wind,,12
 2026_05_CLE_NYJ,referee,,Bill Vinovich
+2026_05_CLE_NYJ,surface,,fieldturf
+2026_05_CLE_NYJ,temp,,64
+2026_05_CLE_NYJ,wind,,11
 2026_05_DEN_LAC,referee,,Shawn Hochuli
+2026_05_DEN_LAC,surface,,matrixturf
 2026_05_DET_ARI,referee,,Carl Cheffers
+2026_05_DET_ARI,surface,,grass
 2026_05_HOU_TEN,referee,,Alex Kemp
+2026_05_HOU_TEN,surface,,matrixturf
+2026_05_HOU_TEN,temp,,64
+2026_05_HOU_TEN,wind,,10
 2026_05_IND_PIT,referee,,Shawn Smith
+2026_05_IND_PIT,surface,,grass
+2026_05_IND_PIT,temp,,62
+2026_05_IND_PIT,wind,,11
 2026_05_LV_NE,referee,,Craig Wrolstad
+2026_05_LV_NE,surface,,fieldturf
+2026_05_LV_NE,temp,,55
+2026_05_LV_NE,wind,,6
 2026_05_MIN_NO,referee,,John Hussey
+2026_05_MIN_NO,surface,,sportturf
 2026_05_NYG_WAS,referee,,Clete Blakeman
+2026_05_NYG_WAS,surface,,grass
+2026_05_NYG_WAS,temp,,64
+2026_05_NYG_WAS,wind,,7
 2026_05_PHI_JAX,referee,,Ron Torbert
 2026_05_PHI_JAX,stadium_id,JAX00,LON02
+2026_05_PHI_JAX,temp,,60
+2026_05_PHI_JAX,wind,,5
 2026_05_SF_SEA,home_qb_id,00-0035704,00-0034869
 2026_05_SF_SEA,home_qb_name,Drew Lock,Sam Darnold
 2026_05_SF_SEA,referee,,Land Clark
+2026_05_SF_SEA,surface,,fieldturf
+2026_05_SF_SEA,temp,,58
+2026_05_SF_SEA,wind,,7
 2026_06_ARI_LA,referee,,Clay Martin
+2026_06_ARI_LA,surface,,matrixturf
 2026_06_BAL_CLE,referee,,Carl Cheffers
+2026_06_BAL_CLE,surface,,grass
+2026_06_BAL_CLE,temp,,59
+2026_06_BAL_CLE,wind,,10
 2026_06_BUF_LV,referee,,Shawn Smith
+2026_06_BUF_LV,surface,,grass
 2026_06_CAR_PHI,referee,,John Hussey
+2026_06_CAR_PHI,surface,,grass
+2026_06_CAR_PHI,temp,,53
+2026_06_CAR_PHI,wind,,6
 2026_06_CHI_ATL,referee,,Scott Novak
+2026_06_CHI_ATL,surface,,fieldturf
 2026_06_DAL_GB,referee,,Craig Wrolstad
+2026_06_DAL_GB,surface,,grass
+2026_06_DAL_GB,temp,,59
+2026_06_DAL_GB,wind,,10
 2026_06_HOU_JAX,referee,,Shawn Hochuli
 2026_06_HOU_JAX,surface,,grass
+2026_06_HOU_JAX,temp,,58
+2026_06_HOU_JAX,wind,,16
 2026_06_LAC_KC,referee,,Alan Eck
+2026_06_LAC_KC,surface,,grass
+2026_06_LAC_KC,temp,,68
+2026_06_LAC_KC,wind,,13
 2026_06_NO_NYG,referee,,Alex Kemp
+2026_06_NO_NYG,surface,,fieldturf
+2026_06_NO_NYG,temp,,56
+2026_06_NO_NYG,wind,,2
 2026_06_NYJ_NE,referee,,Clete Blakeman
+2026_06_NYJ_NE,surface,,fieldturf
+2026_06_NYJ_NE,temp,,51
+2026_06_NYJ_NE,wind,,2
 2026_06_PIT_TB,referee,,Land Clark
+2026_06_PIT_TB,surface,,grass
+2026_06_PIT_TB,temp,,77
+2026_06_PIT_TB,wind,,14
 2026_06_SEA_DEN,away_qb_id,00-0035704,00-0034869
 2026_06_SEA_DEN,away_qb_name,Drew Lock,Sam Darnold
 2026_06_SEA_DEN,referee,,Brad Rogers
+2026_06_SEA_DEN,surface,,grass
+2026_06_SEA_DEN,temp,,53
+2026_06_SEA_DEN,wind,,11
 2026_06_TEN_IND,referee,,Bill Vinovich
+2026_06_TEN_IND,surface,,matrixturf
+2026_06_TEN_IND,temp,,55
+2026_06_TEN_IND,wind,,2
 2026_06_WAS_SF,referee,,Adrian Hill
+2026_06_WAS_SF,surface,,grass
+2026_06_WAS_SF,temp,,64
+2026_06_WAS_SF,wind,,8
 2026_07_CIN_BAL,referee,,Shawn Smith
+2026_07_CIN_BAL,surface,,grass
+2026_07_CIN_BAL,temp,,63
+2026_07_CIN_BAL,wind,,2
 2026_07_CLE_TEN,referee,,Scott Novak
+2026_07_CLE_TEN,surface,,matrixturf
+2026_07_CLE_TEN,temp,,68
+2026_07_CLE_TEN,wind,,3
 2026_07_DAL_PHI,home_qb_id,00-0036389,00-0038400
 2026_07_DAL_PHI,home_qb_name,Jalen Hurts,Tanner McKee
 2026_07_DAL_PHI,referee,,Alex Kemp
+2026_07_DAL_PHI,surface,,grass
+2026_07_DAL_PHI,temp,,59
+2026_07_DAL_PHI,wind,,6
 2026_07_DEN_ARI,referee,,Craig Wrolstad
+2026_07_DEN_ARI,surface,,grass
 2026_07_GB_DET,referee,,Alex Moore
+2026_07_GB_DET,surface,,fieldturf
 2026_07_IND_MIN,referee,,Brad Rogers
+2026_07_IND_MIN,surface,,sportturf
 2026_07_KC_SEA,referee,,John Hussey
+2026_07_KC_SEA,surface,,fieldturf
+2026_07_KC_SEA,temp,,55
+2026_07_KC_SEA,wind,,3
 2026_07_LA_LV,referee,,Ron Torbert
+2026_07_LA_LV,surface,,grass
 2026_07_MIA_NYJ,referee,,Brad Allen
+2026_07_MIA_NYJ,surface,,fieldturf
+2026_07_MIA_NYJ,temp,,65
+2026_07_MIA_NYJ,wind,,2
 2026_07_NE_CHI,referee,,Alan Eck
+2026_07_NE_CHI,surface,,grass
+2026_07_NE_CHI,temp,,61
+2026_07_NE_CHI,wind,,3
 2026_07_NYG_HOU,referee,,Land Clark
+2026_07_NYG_HOU,surface,,matrixturf
 2026_07_PIT_NO,referee,,Bill Vinovich
 2026_07_PIT_NO,roof,dome,outdoors
 2026_07_PIT_NO,surface,,grass
+2026_07_PIT_NO,temp,,59
+2026_07_PIT_NO,wind,,21
 2026_07_SF_ATL,referee,,Clay Martin
+2026_07_SF_ATL,surface,,fieldturf
+2026_07_SF_ATL,temp,,68
+2026_07_SF_ATL,wind,,10
 2026_07_TB_CAR,referee,,Carl Cheffers
+2026_07_TB_CAR,surface,,fieldturf
+2026_07_TB_CAR,temp,,66
+2026_07_TB_CAR,wind,,13
 2026_08_ARI_DAL,referee,,Ron Torbert
+2026_08_ARI_DAL,surface,,matrixturf
 2026_08_ATL_TB,referee,,Alan Eck
+2026_08_ATL_TB,surface,,grass
+2026_08_ATL_TB,temp,,78
+2026_08_ATL_TB,wind,,9
 2026_08_BAL_BUF,referee,,Clay Martin
 2026_08_BAL_BUF,stadium_id,BUF00,BUF02
+2026_08_BAL_BUF,surface,,grass
+2026_08_BAL_BUF,temp,,70
+2026_08_BAL_BUF,wind,,9
 2026_08_CAR_GB,referee,,Scott Novak
+2026_08_CAR_GB,surface,,grass
+2026_08_CAR_GB,temp,,54
+2026_08_CAR_GB,wind,,10
 2026_08_CHI_SEA,referee,,Shawn Smith
+2026_08_CHI_SEA,surface,,fieldturf
+2026_08_CHI_SEA,temp,,47
+2026_08_CHI_SEA,wind,,1
 2026_08_CLE_PIT,referee,,Alex Kemp
+2026_08_CLE_PIT,surface,,grass
+2026_08_CLE_PIT,temp,,66
+2026_08_CLE_PIT,wind,,6
 2026_08_IND_JAX,referee,,Adrian Hill
+2026_08_IND_JAX,surface,,grass
+2026_08_IND_JAX,temp,,78
+2026_08_IND_JAX,wind,,17
 2026_08_KC_DEN,referee,,Clete Blakeman
+2026_08_KC_DEN,surface,,grass
+2026_08_KC_DEN,temp,,63
+2026_08_KC_DEN,wind,,7
 2026_08_LAC_LA,referee,,Brad Rogers
+2026_08_LAC_LA,surface,,matrixturf
 2026_08_LV_NYJ,referee,,John Hussey
+2026_08_LV_NYJ,surface,,fieldturf
+2026_08_LV_NYJ,temp,,61
+2026_08_LV_NYJ,wind,,3
 2026_08_MIN_DET,referee,,Craig Wrolstad
+2026_08_MIN_DET,surface,,fieldturf
 2026_08_NE_MIA,referee,,Alex Moore
+2026_08_NE_MIA,surface,,grass
+2026_08_NE_MIA,temp,,77
+2026_08_NE_MIA,wind,,15
 2026_08_PHI_WAS,referee,,Shawn Hochuli
+2026_08_PHI_WAS,surface,,grass
+2026_08_PHI_WAS,temp,,51
+2026_08_PHI_WAS,wind,,5
 2026_08_TEN_CIN,referee,,Brad Allen
+2026_08_TEN_CIN,surface,,fieldturf
+2026_08_TEN_CIN,temp,,72
+2026_08_TEN_CIN,wind,,6
 2026_09_ARI_SEA,referee,,Clete Blakeman
+2026_09_ARI_SEA,surface,,fieldturf
+2026_09_ARI_SEA,temp,,56
+2026_09_ARI_SEA,wind,,13
 2026_09_BUF_MIN,referee,,Carl Cheffers
+2026_09_BUF_MIN,surface,,sportturf
 2026_09_CIN_ATL,referee,,Craig Wrolstad
 2026_09_CIN_ATL,surface,,grass
 2026_09_CLE_NO,referee,,Shawn Hochuli
+2026_09_CLE_NO,surface,,sportturf
 2026_09_DAL_IND,referee,,Clay Martin
+2026_09_DAL_IND,surface,,matrixturf
+2026_09_DAL_IND,temp,,54
+2026_09_DAL_IND,wind,,10
 2026_09_DEN_CAR,referee,,Alan Eck
+2026_09_DEN_CAR,surface,,fieldturf
+2026_09_DEN_CAR,temp,,63
+2026_09_DEN_CAR,wind,,6
 2026_09_DET_MIA,referee,,Land Clark
+2026_09_DET_MIA,surface,,grass
+2026_09_DET_MIA,temp,,84
+2026_09_DET_MIA,wind,,8
 2026_09_GB_NE,referee,,Alex Kemp
+2026_09_GB_NE,surface,,fieldturf
+2026_09_GB_NE,temp,,52
+2026_09_GB_NE,wind,,15
 2026_09_HOU_LAC,referee,,Alex Moore
+2026_09_HOU_LAC,surface,,matrixturf
 2026_09_JAX_BAL,referee,,Brad Allen
+2026_09_JAX_BAL,surface,,grass
+2026_09_JAX_BAL,temp,,70
+2026_09_JAX_BAL,wind,,4
 2026_09_LA_WAS,referee,,John Hussey
+2026_09_LA_WAS,surface,,grass
+2026_09_LA_WAS,temp,,59
+2026_09_LA_WAS,wind,,8
 2026_09_LV_SF,referee,,Scott Novak
+2026_09_LV_SF,surface,,grass
+2026_09_LV_SF,temp,,70
+2026_09_LV_SF,wind,,4
 2026_09_NYG_PHI,referee,,Bill Vinovich
+2026_09_NYG_PHI,surface,,grass
+2026_09_NYG_PHI,temp,,57
+2026_09_NYG_PHI,wind,,11
 2026_09_NYJ_KC,referee,,Adrian Hill
+2026_09_NYJ_KC,surface,,grass
+2026_09_NYJ_KC,temp,,57
+2026_09_NYJ_KC,wind,,3
 2026_09_TB_CHI,referee,,Ron Torbert
+2026_09_TB_CHI,surface,,grass
+2026_09_TB_CHI,temp,,53
+2026_09_TB_CHI,wind,,5
 2026_10_BUF_NYJ,referee,,Ron Torbert
+2026_10_BUF_NYJ,surface,,fieldturf
+2026_10_BUF_NYJ,temp,,49
+2026_10_BUF_NYJ,wind,,11
 2026_10_CAR_NO,referee,,Duane Heydt
+2026_10_CAR_NO,surface,,sportturf
 2026_10_HOU_CLE,referee,,Shawn Smith
+2026_10_HOU_CLE,surface,,grass
+2026_10_HOU_CLE,temp,,46
+2026_10_HOU_CLE,wind,,15
 2026_10_JAX_TEN,referee,,Barry Anderson
+2026_10_JAX_TEN,surface,,matrixturf
+2026_10_JAX_TEN,temp,,50
+2026_10_JAX_TEN,wind,,4
 2026_10_KC_ATL,referee,,Alan Eck
+2026_10_KC_ATL,surface,,fieldturf
 2026_10_LAC_BAL,home_qb_id,00-0035993,00-0033119
 2026_10_LAC_BAL,home_qb_name,Tyler Huntley,Jacoby Brissett
 2026_10_LAC_BAL,referee,,Adrian Hill
+2026_10_LAC_BAL,surface,,grass
+2026_10_LAC_BAL,temp,,49
+2026_10_LAC_BAL,wind,,2
 2026_10_LA_ARI,home_qb_id,00-0035289,00-0041561
 2026_10_LA_ARI,home_qb_name,Gardner Minshew,Carson Beck
 2026_10_LA_ARI,referee,,Land Clark
+2026_10_LA_ARI,surface,,grass
+2026_10_LA_ARI,temp,,75
+2026_10_LA_ARI,wind,,3
 2026_10_MIA_IND,referee,,Don Willard
+2026_10_MIA_IND,surface,,matrixturf
 2026_10_MIN_GB,referee,,Clete Blakeman
+2026_10_MIN_GB,surface,,grass
+2026_10_MIN_GB,temp,,45
+2026_10_MIN_GB,wind,,5
 2026_10_NE_DET,referee,,Clay Martin
 2026_10_NE_DET,roof,dome,outdoors
 2026_10_NE_DET,surface,,grass
+2026_10_NE_DET,temp,,52
+2026_10_NE_DET,wind,,3
 2026_10_PIT_CIN,referee,,Don Willard
+2026_10_PIT_CIN,surface,,fieldturf
+2026_10_PIT_CIN,temp,,42
+2026_10_PIT_CIN,wind,,2
 2026_10_SEA_LV,away_qb_id,00-0034869,00-0035704
 2026_10_SEA_LV,away_qb_name,Sam Darnold,Drew Lock
 2026_10_SEA_LV,referee,,Bill Vinovich
+2026_10_SEA_LV,surface,,grass
 2026_10_SF_DAL,referee,,John Hussey
+2026_10_SF_DAL,surface,,matrixturf
 2026_10_WAS_NYG,referee,,Brad Rogers
+2026_10_WAS_NYG,surface,,fieldturf
+2026_10_WAS_NYG,temp,,48
+2026_10_WAS_NYG,wind,,9
 2026_11_ARI_KC,referee,,Brad Allen
+2026_11_ARI_KC,surface,,grass
+2026_11_ARI_KC,temp,,46
+2026_11_ARI_KC,wind,,20
 2026_11_BAL_CAR,referee,,Shawn Hochuli
+2026_11_BAL_CAR,surface,,fieldturf
+2026_11_BAL_CAR,temp,,58
+2026_11_BAL_CAR,wind,,8
 2026_11_CIN_WAS,referee,,Bill Vinovich
+2026_11_CIN_WAS,surface,,grass
+2026_11_CIN_WAS,temp,,59
+2026_11_CIN_WAS,wind,,9
 2026_11_IND_HOU,referee,,Shawn Smith
+2026_11_IND_HOU,surface,,matrixturf
+2026_11_IND_HOU,temp,,68
+2026_11_IND_HOU,wind,,4
 2026_11_JAX_NYG,referee,,Craig Wrolstad
+2026_11_JAX_NYG,surface,,fieldturf
+2026_11_JAX_NYG,temp,,60
+2026_11_JAX_NYG,wind,,3
 2026_11_LV_DEN,referee,,Carl Cheffers
+2026_11_LV_DEN,surface,,grass
+2026_11_LV_DEN,temp,,44
+2026_11_LV_DEN,wind,,9
 2026_11_MIA_BUF,referee,,Scott Novak
 2026_11_MIA_BUF,stadium_id,BUF00,BUF02
+2026_11_MIA_BUF,surface,,grass
+2026_11_MIA_BUF,temp,,64
+2026_11_MIA_BUF,wind,,12
 2026_11_MIN_SF,referee,,Alex Moore
 2026_11_MIN_SF,surface,,grass
+2026_11_MIN_SF,temp,,63
+2026_11_MIN_SF,wind,,16
 2026_11_NO_CHI,referee,,Brad Rogers
+2026_11_NO_CHI,surface,,grass
+2026_11_NO_CHI,temp,,56
+2026_11_NO_CHI,wind,,9
 2026_11_NYJ_LAC,referee,,Alex Kemp
+2026_11_NYJ_LAC,surface,,matrixturf
 2026_11_PIT_PHI,referee,,Land Clark
+2026_11_PIT_PHI,surface,,grass
+2026_11_PIT_PHI,temp,,63
+2026_11_PIT_PHI,wind,,9
 2026_11_TB_DET,referee,,Adrian Hill
+2026_11_TB_DET,surface,,fieldturf
 2026_11_TEN_DAL,referee,,Clete Blakeman
+2026_11_TEN_DAL,surface,,matrixturf
 2026_12_ATL_MIN,referee,,Shawn Smith
+2026_12_ATL_MIN,surface,,sportturf
 2026_12_BAL_HOU,referee,,Brad Rogers
+2026_12_BAL_HOU,surface,,matrixturf
 2026_12_CAR_TB,referee,,Clete Blakeman
+2026_12_CAR_TB,surface,,grass
+2026_12_CAR_TB,temp,,72
+2026_12_CAR_TB,wind,,3
 2026_12_CHI_DET,referee,,Shawn Hochuli
+2026_12_CHI_DET,surface,,fieldturf
 2026_12_DEN_PIT,referee,,Brad Allen
+2026_12_DEN_PIT,surface,,grass
+2026_12_DEN_PIT,temp,,37
+2026_12_DEN_PIT,wind,,13
 2026_12_GB_LA,referee,,Alan Eck
+2026_12_GB_LA,surface,,matrixturf
 2026_12_KC_BUF,referee,,Alex Kemp
 2026_12_KC_BUF,stadium_id,BUF00,BUF02
+2026_12_KC_BUF,surface,,grass
+2026_12_KC_BUF,temp,,33
+2026_12_KC_BUF,wind,,19
 2026_12_LV_CLE,referee,,Craig Wrolstad
+2026_12_LV_CLE,surface,,grass
+2026_12_LV_CLE,temp,,50
+2026_12_LV_CLE,wind,,12
 2026_12_NE_LAC,away_qb_id,00-0039851,00-0038476
 2026_12_NE_LAC,away_qb_name,Drake Maye,Tommy DeVito
 2026_12_NE_LAC,referee,,John Hussey
+2026_12_NE_LAC,surface,,matrixturf
 2026_12_NO_CIN,referee,,Scott Novak
+2026_12_NO_CIN,surface,,fieldturf
+2026_12_NO_CIN,temp,,52
+2026_12_NO_CIN,wind,,21
 2026_12_NYG_IND,referee,,Ron Torbert
+2026_12_NYG_IND,surface,,matrixturf
 2026_12_NYJ_MIA,referee,,Clay Martin
+2026_12_NYJ_MIA,surface,,grass
+2026_12_NYJ_MIA,temp,,81
+2026_12_NYJ_MIA,wind,,13
 2026_12_PHI_DAL,referee,,Adrian Hill
+2026_12_PHI_DAL,surface,,matrixturf
 2026_12_SEA_SF,referee,,Carl Cheffers
+2026_12_SEA_SF,surface,,grass
+2026_12_SEA_SF,temp,,68
+2026_12_SEA_SF,wind,,12
 2026_12_TEN_JAX,referee,,Bill Vinovich
+2026_12_TEN_JAX,surface,,grass
+2026_12_TEN_JAX,temp,,63
+2026_12_TEN_JAX,wind,,4
 2026_12_WAS_ARI,referee,,Land Clark
+2026_12_WAS_ARI,surface,,grass
+2026_12_WAS_ARI,temp,,75
+2026_12_WAS_ARI,wind,,4
 2026_13_BUF_NE,referee,,Alan Eck
+2026_13_BUF_NE,surface,,fieldturf
+2026_13_BUF_NE,temp,,42
+2026_13_BUF_NE,wind,,7
 2026_13_CAR_MIN,referee,,Ron Torbert
+2026_13_CAR_MIN,surface,,sportturf
 2026_13_CIN_CLE,referee,,Alex Moore
+2026_13_CIN_CLE,surface,,grass
+2026_13_CIN_CLE,temp,,59
+2026_13_CIN_CLE,wind,,20
 2026_13_DAL_SEA,referee,,Brad Rogers
+2026_13_DAL_SEA,surface,,fieldturf
+2026_13_DAL_SEA,temp,,49
+2026_13_DAL_SEA,wind,,13
 2026_13_DET_ATL,referee,,Bill Vinovich
+2026_13_DET_ATL,surface,,fieldturf
 2026_13_GB_NO,referee,,Craig Wrolstad
+2026_13_GB_NO,surface,,sportturf
 2026_13_HOU_PIT,referee,,Scott Novak
+2026_13_HOU_PIT,surface,,grass
+2026_13_HOU_PIT,temp,,56
+2026_13_HOU_PIT,wind,,13
 2026_13_JAX_CHI,referee,,Alex Kemp
+2026_13_JAX_CHI,surface,,grass
+2026_13_JAX_CHI,temp,,50
+2026_13_JAX_CHI,wind,,9
 2026_13_KC_LA,referee,,Carl Cheffers
+2026_13_KC_LA,surface,,matrixturf
 2026_13_LAC_TB,referee,,Clay Martin
+2026_13_LAC_TB,surface,,grass
+2026_13_LAC_TB,temp,,80
+2026_13_LAC_TB,wind,,8
 2026_13_MIA_DEN,referee,,Shawn Smith
+2026_13_MIA_DEN,surface,,grass
+2026_13_MIA_DEN,temp,,36
+2026_13_MIA_DEN,wind,,6
 2026_13_PHI_ARI,referee,,John Hussey
+2026_13_PHI_ARI,surface,,grass
+2026_13_PHI_ARI,temp,,62
+2026_13_PHI_ARI,wind,,0
 2026_13_SF_NYG,referee,,Land Clark
+2026_13_SF_NYG,surface,,fieldturf
+2026_13_SF_NYG,temp,,45
+2026_13_SF_NYG,wind,,7
 2026_13_WAS_TEN,referee,,Shawn Hochuli
+2026_13_WAS_TEN,surface,,matrixturf
+2026_13_WAS_TEN,temp,,68
+2026_13_WAS_TEN,wind,,12
 2026_14_ATL_CLE,referee,,John Hussey
+2026_14_ATL_CLE,surface,,grass
+2026_14_ATL_CLE,temp,,50
+2026_14_ATL_CLE,wind,,13
 2026_14_BUF_GB,referee,,Adrian Hill
+2026_14_BUF_GB,surface,,grass
+2026_14_BUF_GB,temp,,31
+2026_14_BUF_GB,wind,,6
 2026_14_CHI_MIA,referee,,Clete Blakeman
+2026_14_CHI_MIA,surface,,grass
+2026_14_CHI_MIA,temp,,80
+2026_14_CHI_MIA,wind,,17
 2026_14_DEN_NYJ,referee,,Alex Moore
+2026_14_DEN_NYJ,surface,,fieldturf
+2026_14_DEN_NYJ,temp,,53
+2026_14_DEN_NYJ,wind,,10
 2026_14_HOU_WAS,referee,,Alex Kemp
+2026_14_HOU_WAS,surface,,grass
+2026_14_HOU_WAS,temp,,55
+2026_14_HOU_WAS,wind,,12
 2026_14_IND_PHI,referee,,Brad Rogers
+2026_14_IND_PHI,surface,,grass
+2026_14_IND_PHI,temp,,55
+2026_14_IND_PHI,wind,,9
 2026_14_KC_CIN,referee,,Craig Wrolstad
+2026_14_KC_CIN,surface,,fieldturf
+2026_14_KC_CIN,temp,,51
+2026_14_KC_CIN,wind,,7
 2026_14_LAC_LV,referee,,Alan Eck
+2026_14_LAC_LV,surface,,grass
 2026_14_LA_SF,referee,,Brad Allen
+2026_14_LA_SF,surface,,grass
+2026_14_LA_SF,temp,,57
+2026_14_LA_SF,wind,,6
 2026_14_MIN_NE,referee,,Bill Vinovich
+2026_14_MIN_NE,surface,,fieldturf
+2026_14_MIN_NE,temp,,34
+2026_14_MIN_NE,wind,,5
 2026_14_NO_CAR,referee,,Land Clark
+2026_14_NO_CAR,surface,,fieldturf
+2026_14_NO_CAR,temp,,56
+2026_14_NO_CAR,wind,,4
 2026_14_NYG_SEA,referee,,Clay Martin
+2026_14_NYG_SEA,surface,,fieldturf
+2026_14_NYG_SEA,temp,,45
+2026_14_NYG_SEA,wind,,5
 2026_14_PIT_JAX,referee,,Ron Torbert
+2026_14_PIT_JAX,surface,,grass
+2026_14_PIT_JAX,temp,,66
+2026_14_PIT_JAX,wind,,8
 2026_14_TB_BAL,referee,,Scott Novak
+2026_14_TB_BAL,surface,,grass
+2026_14_TB_BAL,temp,,52
+2026_14_TB_BAL,wind,,7
 2026_14_TEN_DET,referee,,Shawn Smith
+2026_14_TEN_DET,surface,,fieldturf
 2026_15_ATL_WAS,referee,,Craig Wrolstad
+2026_15_ATL_WAS,surface,,grass
+2026_15_ATL_WAS,temp,,42
+2026_15_ATL_WAS,wind,,7
 2026_15_BAL_PIT,referee,,Alex Moore
+2026_15_BAL_PIT,surface,,grass
+2026_15_BAL_PIT,temp,,41
+2026_15_BAL_PIT,wind,,8
 2026_15_CHI_BUF,referee,,Carl Cheffers
 2026_15_CHI_BUF,stadium_id,BUF00,BUF02
+2026_15_CHI_BUF,surface,,grass
+2026_15_CHI_BUF,temp,,31
+2026_15_CHI_BUF,wind,,7
 2026_15_CIN_CAR,referee,,John Hussey
+2026_15_CIN_CAR,surface,,fieldturf
+2026_15_CIN_CAR,temp,,49
+2026_15_CIN_CAR,wind,,6
 2026_15_CLE_NYG,referee,,Clete Blakeman
+2026_15_CLE_NYG,surface,,fieldturf
+2026_15_CLE_NYG,temp,,40
+2026_15_CLE_NYG,wind,,12
 2026_15_DAL_LA,referee,,Land Clark
+2026_15_DAL_LA,surface,,matrixturf
 2026_15_DEN_LV,referee,,Bill Vinovich
+2026_15_DEN_LV,surface,,grass
 2026_15_DET_MIN,referee,,Alex Kemp
+2026_15_DET_MIN,surface,,sportturf
 2026_15_IND_TEN,referee,,Alan Eck
+2026_15_IND_TEN,surface,,matrixturf
+2026_15_IND_TEN,temp,,53
+2026_15_IND_TEN,wind,,10
 2026_15_JAX_HOU,away_qb_id,00-0036971,00-0040234
 2026_15_JAX_HOU,away_qb_name,Trevor Lawrence,Quinn Ewers
 2026_15_JAX_HOU,referee,,Clay Martin
+2026_15_JAX_HOU,surface,,matrixturf
 2026_15_MIA_GB,away_qb_id,00-0040014,00-0038128
 2026_15_MIA_GB,away_qb_name,Kyle McCord,Malik Willis
 2026_15_MIA_GB,referee,,Ron Torbert
+2026_15_MIA_GB,surface,,grass
+2026_15_MIA_GB,temp,,36
+2026_15_MIA_GB,wind,,7
 2026_15_NE_KC,referee,,Shawn Smith
+2026_15_NE_KC,surface,,grass
+2026_15_NE_KC,temp,,57
+2026_15_NE_KC,wind,,10
 2026_15_NO_TB,referee,,Shawn Hochuli
+2026_15_NO_TB,surface,,grass
+2026_15_NO_TB,temp,,63
+2026_15_NO_TB,wind,,7
 2026_15_NYJ_ARI,referee,,Scott Novak
+2026_15_NYJ_ARI,surface,,grass
+2026_15_NYJ_ARI,temp,,70
+2026_15_NYJ_ARI,wind,,0
 2026_15_SEA_PHI,referee,,Brad Allen
+2026_15_SEA_PHI,surface,,grass
+2026_15_SEA_PHI,temp,,38
+2026_15_SEA_PHI,wind,,8
 2026_15_SF_LAC,referee,,Adrian Hill
+2026_15_SF_LAC,surface,,matrixturf
 2026_16_ARI_NO,away_qb_id,00-0039577,00-0041561
 2026_16_ARI_NO,away_qb_name,Kedon Slovis,Carson Beck
 2026_16_ARI_NO,referee,,Brad Rogers
+2026_16_ARI_NO,surface,,sportturf
 2026_16_BUF_DEN,referee,,Craig Wrolstad
+2026_16_BUF_DEN,surface,,grass
+2026_16_BUF_DEN,temp,,53
+2026_16_BUF_DEN,wind,,9
 2026_16_CAR_PIT,referee,,Bill Vinovich
+2026_16_CAR_PIT,surface,,grass
+2026_16_CAR_PIT,temp,,40
+2026_16_CAR_PIT,wind,,3
 2026_16_CIN_IND,referee,,Alex Kemp
+2026_16_CIN_IND,surface,,matrixturf
 2026_16_CLE_BAL,referee,,Shawn Smith
+2026_16_CLE_BAL,surface,,grass
+2026_16_CLE_BAL,temp,,42
+2026_16_CLE_BAL,wind,,2
 2026_16_GB_CHI,referee,,Clay Martin
+2026_16_GB_CHI,surface,,grass
+2026_16_GB_CHI,temp,,30
+2026_16_GB_CHI,wind,,16
 2026_16_HOU_PHI,home_qb_id,00-0039398,00-0038400
 2026_16_HOU_PHI,home_qb_name,Joe Milton III,Tanner McKee
 2026_16_HOU_PHI,referee,,Carl Cheffers
+2026_16_HOU_PHI,surface,,grass
+2026_16_HOU_PHI,temp,,57
+2026_16_HOU_PHI,wind,,11
 2026_16_JAX_DAL,referee,,Alan Eck
+2026_16_JAX_DAL,surface,,matrixturf
 2026_16_LAC_MIA,home_qb_id,00-0040014,00-0038128
 2026_16_LAC_MIA,home_qb_name,Kyle McCord,Malik Willis
 2026_16_LAC_MIA,referee,,Brad Allen
+2026_16_LAC_MIA,surface,,grass
+2026_16_LAC_MIA,temp,,77
+2026_16_LAC_MIA,wind,,6
 2026_16_LA_SEA,referee,,Adrian Hill
+2026_16_LA_SEA,surface,,fieldturf
+2026_16_LA_SEA,temp,,44
+2026_16_LA_SEA,wind,,8
 2026_16_NE_NYJ,referee,,Shawn Hochuli
+2026_16_NE_NYJ,surface,,fieldturf
+2026_16_NE_NYJ,temp,,45
+2026_16_NE_NYJ,wind,,1
+2026_16_NYG_DET,referee,,Scott Novak
+2026_16_NYG_DET,surface,,fieldturf
 2026_16_SF_KC,referee,,Ron Torbert
+2026_16_SF_KC,surface,,grass
+2026_16_SF_KC,temp,,48
+2026_16_SF_KC,wind,,0
 2026_16_TB_ATL,referee,,Alex Moore
+2026_16_TB_ATL,surface,,fieldturf
 2026_16_TEN_LV,referee,,John Hussey
+2026_16_TEN_LV,surface,,grass
 2026_16_WAS_MIN,referee,,Clete Blakeman
+2026_16_WAS_MIN,surface,,sportturf
 2026_18_NYJ_BUF,stadium_id,BUF00,BUF02
 2026_18_NYJ_BUF,surface,a_turf,grass
